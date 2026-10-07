@@ -1,6 +1,6 @@
 import { CATEGORY_BUTTONS_MAPPING, COLUMNS_MAPPING } from "./constants";
 import {hasActiveButton, mapCompanyToButton} from "./helpers";
-import {searchNif} from "../be";
+import {CachedCategory, getCategoryWithCache} from "../be/getCategoryWithCache";
 
 const table: Element = document.querySelector("#listaPendencias > tbody");
 
@@ -23,10 +23,11 @@ const selectCategories = () => {
 
 
             if(nif) {
-                searchNif(nif).then((categoryFromBe) => {
+                getCategoryWithCache(nif).then((categoryFromBe: CachedCategory) => {
                     let category: CATEGORY_BUTTONS_MAPPING | undefined = categoryFromBe ?? mapCompanyToButton(company);
 
                     if(category !== undefined) {
+                        // Filter all tags to include only the buttons
                         const categoryButtons = item.children[COLUMNS_MAPPING.CATEGORY_BUTTONS_POSITION]!.children[0].querySelectorAll("button");
 
                         categoryButtons[category]!.click()

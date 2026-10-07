@@ -51,5 +51,4 @@ export const hasActiveButton = (rowEl: Element)=> {
     return rowEl.querySelector(
         '.selecaoSector button.active'
     ) !== null;
-
 }
