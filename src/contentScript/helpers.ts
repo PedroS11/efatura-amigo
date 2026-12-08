@@ -49,6 +49,6 @@ export const mapCompanyToButton = (company: string): number => {
 
 export const hasActiveButton = (rowEl: Element)=> {
     return rowEl.querySelector(
-        '.selecaoSector button.active'
+        "svg"
     ) !== null;
 }

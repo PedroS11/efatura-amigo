@@ -20,7 +20,8 @@
     {
       "matches": [
         "https://faturas.portaldasfinancas.gov.pt/resolverListaPendenciasAdquirenteForm.action",
-        "https://faturas.portaldasfinancas.gov.pt/resolverListaPendenciasAdquirente.action"
+        "https://faturas.portaldasfinancas.gov.pt/resolverListaPendenciasAdquirente.action",
+        "https://faturas.portaldasfinancas.gov.pt/efatura/adquirente/resolver-pendencias"
       ],
       "js": [
         "./static/js/content.js"

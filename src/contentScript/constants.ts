@@ -4,7 +4,6 @@ export enum CATEGORY_BUTTONS_MAPPING {
     "Educacao",
     "Imoveis",
     "Lares",
-    "Outros",
     "Reparacao Automovel",
     "Reparacao Motas",
     "Alimentacao/Hotelaria",
@@ -14,7 +13,9 @@ export enum CATEGORY_BUTTONS_MAPPING {
     "Jornais e Revista",
     "Comercio a retalho de livros",
     "Atividades artisticas e literarias",
-    "Atividades dos museus e monumentos historicos"
+    "Atividades dos museus e monumentos historicos",
+    "Outros",
+
 }
 
 export const SAUDE_KEYWORDS = ["hospital", "farmacia", "farmácia", "saude", "saúde"];
