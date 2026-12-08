@@ -28,7 +28,7 @@ export default defineConfig({
       },
     },
     // Don't minify for easier debugging in Chrome extension
-    minify: true,
+    minify: false,
     // Disable code splitting for Chrome extension compatibility
     cssCodeSplit: false,
   },

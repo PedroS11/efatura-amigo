@@ -48,7 +48,5 @@ export const mapCompanyToButton = (company: string): number => {
 
 
 export const hasActiveButton = (rowEl: Element)=> {
-    return rowEl.querySelector(
-        "svg"
-    ) !== null;
+    return rowEl.children[1].querySelector("span > svg") !== null;
 }
